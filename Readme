@@ -10,7 +10,7 @@ Date Normalization: Parses mixed date formats (`YYYY-MM-DD`, `MM/DD/YYYY`, `YYYY
 Margin Calculation & Operational Flags: Calculates `profit_margin` (`%`) and flags rows as `Ready`, `ReStock`, or `Needs Pricing`.
 Multi-Tab Excel Export: Outputs `Cleaned_Inventory_Report.xlsx` split into `Clean_Catalog` and `Action_Required` tabs with currency/percentage formatting and auto-fitted column widths.
 
-Click Here To Watch The Live Demo: https://github.com/user-attachments/assets/713ff237-e59f-4dc9-bb6b-766e8ca98ee8
+Watch The Live Demo Here: https://github.com/user-attachments/assets/713ff237-e59f-4dc9-bb6b-766e8ca98ee8
 
 How to Run Locally
 ```bash
