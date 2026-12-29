@@ -14,8 +14,8 @@ Watch The Live Demo Here: https://github.com/user-attachments/assets/713ff237-e5
 
 How to Run Locally
 ```bash
-git clone https://github.com
-cd supplier-inventory-cleaner
+git clone [https://github.com](https://github.com/JayT1966-bit/Supplier_Inventory_Cleaner)
+cd main.py
 pip install -r requirements.txt
-python clean_inventory.py
+python main.py
 ```
